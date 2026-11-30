@@ -1,5 +1,7 @@
 # B2C Plugin: Salesforce Help Search
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 Search Salesforce Help and fetch Help/Developer docs details with caching and secure token storage.
 
 Highlights:
@@ -289,3 +291,9 @@ Notes:
 ```bash
 b2c plugins unlink b2c-plugin-help-docs-viewer
 ```
+
+## Support
+
+If this plugin is useful to you, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
